@@ -1,0 +1,24 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "drchrono"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://drchrono.com/o/authorize/"
+token_url = "https://drchrono.com/o/token/"
+scopes = []
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+read = ["billing:patient-payment:read", "billing:read", "calendar:read", "clinical:read", "labs:read", "messages:read", "patients:read", "patients:summary:read", "settings:read", "tasks:read", "user:read"]
+all = ["billing:patient-payment:read", "billing:patient-payment:write", "billing:read", "billing:write", "calendar:read", "calendar:write", "clinical:read", "clinical:write", "labs:read", "labs:write", "messages:read", "messages:write", "patients:read", "patients:summary:read", "patients:summary:write", "patients:write", "settings:read", "settings:write", "tasks:read", "tasks:write", "user:read", "user:write"]
+
+[proxy]
+allowed_hosts = ["app.drchrono.com"]
+base_url = "https://app.drchrono.com"

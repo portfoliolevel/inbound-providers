@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "facebook-pages"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://graph.facebook.com/oauth/authorize"
+token_url = "https://graph.facebook.com/oauth/access_token"
+scopes = ["pages_show_list", "pages_manage_posts", "business_management", "pages_read_engagement"]
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+read = ["pages_read_engagement"]
+
+[proxy]
+allowed_hosts = ["graph.facebook.com"]
+base_url = "https://graph.facebook.com/v23.0"

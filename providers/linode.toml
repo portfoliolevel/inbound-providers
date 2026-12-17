@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "linode"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://login.linode.com/oauth/authorize"
+token_url = "https://login.linode.com/oauth/token"
+scopes = []
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+all = ["account:read_only", "account:read_write", "databases:read_only", "databases:read_write", "domains:read_only", "domains:read_write", "events:read_only", "events:read_write", "firewall:read_only", "firewall:read_write", "images:read_only", "images:read_write", "ips:read", "ips:read_only", "ips:read_write", "linodes:read_only", "linodes:read_write", "lke:read_only", "lke:read_write", "longview:read_only", "longview:read_write", "nodebalancers:read_only", "nodebalancers:read_write", "object_storage:read_only", "object_storage:read_write", "stackscripts:read_only", "stackscripts:read_write", "volumes:read_only", "volumes:read_write"]
+
+[proxy]
+allowed_hosts = ["api.linode.com"]
+base_url = "https://api.linode.com/v4"

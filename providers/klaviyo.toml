@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "klaviyo"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://www.klaviyo.com/oauth/authorize"
+token_url = "https://a.klaviyo.com/oauth/token"
+scopes = ["profiles:read", "profiles:write", "lists:read", "lists:write", "tags:read", "segments:read", "events:read", "events:write", "subscriptions:read", "subscriptions:write", "accounts:read"]
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+read = ["profiles:read", "lists:read", "tags:read", "segments:read", "events:read", "subscriptions:read", "accounts:read"]
+
+[proxy]
+allowed_hosts = ["a.klaviyo.com"]
+base_url = "https://a.klaviyo.com/api"

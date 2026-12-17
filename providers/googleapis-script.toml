@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "googleapis-script"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://accounts.google.com/o/oauth2/auth"
+token_url = "https://accounts.google.com/o/oauth2/token"
+scopes = ["https://www.googleapis.com/auth/script.deployments.readonly", "https://www.googleapis.com/auth/script.projects.readonly"]
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+all = ["https://mail.google.com/", "https://www.google.com/calendar/feeds", "https://www.google.com/m8/feeds", "https://www.googleapis.com/auth/admin.directory.group", "https://www.googleapis.com/auth/admin.directory.user", "https://www.googleapis.com/auth/documents", "https://www.googleapis.com/auth/drive", "https://www.googleapis.com/auth/forms", "https://www.googleapis.com/auth/forms.currentonly", "https://www.googleapis.com/auth/groups", "https://www.googleapis.com/auth/script.deployments", "https://www.googleapis.com/auth/script.deployments.readonly", "https://www.googleapis.com/auth/script.metrics", "https://www.googleapis.com/auth/script.processes", "https://www.googleapis.com/auth/script.projects", "https://www.googleapis.com/auth/script.projects.readonly", "https://www.googleapis.com/auth/spreadsheets", "https://www.googleapis.com/auth/userinfo.email"]
+
+[proxy]
+allowed_hosts = ["script.googleapis.com"]
+base_url = "https://script.googleapis.com"

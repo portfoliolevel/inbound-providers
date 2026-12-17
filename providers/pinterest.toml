@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "pinterest"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://www.pinterest.com/oauth/"
+token_url = "https://api.pinterest.com/v5/oauth/token"
+scopes = ["ads:read", "boards:read", "boards:write", "boards:read_secret", "pins:read", "pins:write", "pins:read_secret", "user_accounts:read"]
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+read = ["ads:read", "boards:read", "boards:read_secret", "pins:read", "pins:read_secret", "user_accounts:read"]
+
+[proxy]
+allowed_hosts = ["api.pinterest.com"]
+base_url = "https://api.pinterest.com/v5"

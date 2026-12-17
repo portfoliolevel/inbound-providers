@@ -1,0 +1,24 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "climate"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://climate.com/static/app-login/"
+token_url = "https://api.climate.com/api/oauth/token"
+scopes = []
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+read = ["asApplied:read", "asHarvested:read", "asPlanted:read", "avroAgronomicData:read", "customerInsights:read", "diagnostics:read", "exports:read", "farmOrganizations:read", "fields:read", "operations:read", "plantingActivitySummary:read", "resourceOwners:read", "scouting:read"]
+all = ["asApplied:read", "asApplied:write", "asHarvested:read", "asHarvested:write", "asPlanted:read", "asPlanted:write", "avroAgronomicData:read", "boundaries:write", "customerInsights:read", "diagnostics:read", "exports:read", "farmOrganizations:read", "fields:read", "fields:write", "imagery:write", "operations:read", "plantingActivitySummary:read", "platform", "resourceOwners:read", "rx:write", "scouting:read", "soil:write", "standCount:write", "weedCount:write"]
+
+[proxy]
+allowed_hosts = ["platform.climate.com"]
+base_url = "https://platform.climate.com"

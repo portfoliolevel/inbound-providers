@@ -1,0 +1,23 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+# OAuth: register the redirect URI http://127.0.0.1:8472/callback with the provider.
+name = "googleapis-tagmanager"
+auth_type = "oauth2"
+verification = "unverified"
+client_id = ""
+auth_url = "https://accounts.google.com/o/oauth2/auth"
+token_url = "https://accounts.google.com/o/oauth2/token"
+scopes = ["https://www.googleapis.com/auth/tagmanager.readonly"]
+redirect_port = 8472
+redirect_path = "/callback"
+
+[scope_profiles]
+all = ["https://www.googleapis.com/auth/tagmanager.delete.containers", "https://www.googleapis.com/auth/tagmanager.edit.containers", "https://www.googleapis.com/auth/tagmanager.edit.containerversions", "https://www.googleapis.com/auth/tagmanager.manage.accounts", "https://www.googleapis.com/auth/tagmanager.manage.users", "https://www.googleapis.com/auth/tagmanager.publish", "https://www.googleapis.com/auth/tagmanager.readonly"]
+
+[proxy]
+allowed_hosts = ["tagmanager.googleapis.com"]
+base_url = "https://tagmanager.googleapis.com"

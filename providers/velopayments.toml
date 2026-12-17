@@ -1,0 +1,16 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+name = "velopayments"
+auth_type = "client_credentials"
+verification = "unverified"
+client_id = ""
+token_url = "https://api.sandbox.velopayments.com/v1/login"
+scopes = []
+
+[proxy]
+allowed_hosts = ["api.sandbox.velopayments.com"]
+base_url = "https://api.sandbox.velopayments.com"

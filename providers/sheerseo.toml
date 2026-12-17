@@ -1,0 +1,14 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+name = "sheerseo"
+auth_type = "api_key"
+verification = "unverified"
+
+[proxy]
+allowed_hosts = ["www.sheerseo.com"]
+base_url = "https://www.sheerseo.com/seo/api"
+auth_placement = { type = "query_param", name = "apiKey" }

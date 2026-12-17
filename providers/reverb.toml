@@ -1,0 +1,19 @@
+# Generated provider definition. Do not edit by hand; regenerate.
+# verification = unverified: the endpoints, auth style and scopes below
+# have not been checked by a person against the live service.
+# Review before `inbound-connect provider add`.
+# DNS/TLS: every host below resolved to public addresses and completed a
+# certificate-validated TLS handshake on 443 (2026-12-15).
+name = "reverb"
+auth_type = "client_credentials"
+verification = "unverified"
+client_id = ""
+token_url = "https://reverb.com/oauth/token"
+scopes = ["read_feedback", "read_listings", "read_lists", "read_messages", "read_offers", "read_orders", "read_payouts", "read_profile"]
+
+[scope_profiles]
+all = ["public", "read_feedback", "read_listings", "read_lists", "read_messages", "read_offers", "read_orders", "read_payouts", "read_profile", "write_feedback", "write_listings", "write_listings_for_others", "write_lists", "write_messages", "write_offers", "write_orders", "write_profile", "write_reviews"]
+
+[proxy]
+allowed_hosts = ["api.reverb.com"]
+base_url = "https://api.reverb.com/api"
